@@ -1,0 +1,4 @@
+scenario,dust_mg_m3,smoke_mg_m3,temperature_c,obstacles,mean_snr_db,min_snr_db,max_snr_db,median_ber,coverage_ber_1e6_pct,coverage_ber_1e3_pct
+"A) Ideal limpio (0 mg/m³ polvo, 25 °C, sin obstáculos)",0.0,0.0,25.0,No,29.1,22.98,31.19,8.02e-201,100.0,100.0
+"B) Operación minera normal (80 mg/m³ polvo, 15 mg/m³ humo, 45 °C + obst.)",80.0,15.0,45.0,Yes,17.16,-10.39,21.2,2.91e-15,88.9,96.3
+"C) Condición hostil crítica (165 mg/m³ polvo, 30 mg/m³ humo, 70 °C + obst.)",165.0,30.0,70.0,Yes,6.54,-25.36,11.48,9.77e-03,0.0,16.2
